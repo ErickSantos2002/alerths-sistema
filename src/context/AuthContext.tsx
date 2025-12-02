@@ -1,5 +1,4 @@
 import React, { createContext, useState, useEffect, ReactNode } from 'react';
-import { login as apiLogin, getMe } from '../services/controlapi'; // ✅ Mudança aqui
 
 type AuthContextType = {
   user: { id: number; username: string; role: string } | null;
